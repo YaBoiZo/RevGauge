@@ -1,0 +1,4 @@
+build/
+promo/
+*.bak*
+.DS_Store
