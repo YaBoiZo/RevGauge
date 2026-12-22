@@ -6,7 +6,7 @@ APP=build/RevGauge.app
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
-swiftc -O -swift-version 5 -framework Cocoa main.swift Processes.swift -o "$APP/Contents/MacOS/RevGauge"
+swiftc -O -swift-version 5 -target "$(uname -m)-apple-macos13.0" -framework Cocoa main.swift Processes.swift -o "$APP/Contents/MacOS/RevGauge"
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
