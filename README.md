@@ -40,3 +40,7 @@ The app is signed ad hoc on your own machine by `build.sh`, so there's no Gateke
 | `Processes.swift` | Process sampling and the click-to-quit panel |
 | `makeicon.swift` | Draws the app icon |
 | `build.sh` | Builds `build/RevGauge.app` with `swiftc` |
+
+## License
+
+[MIT](LICENSE)
